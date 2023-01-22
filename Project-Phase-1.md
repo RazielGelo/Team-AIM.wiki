@@ -5,7 +5,11 @@
 * Journey Map (x1)
 * Persona (x1)
 ## Michael Chua
+* placeholder
+* placeholder
 ## Inigo Rosada
+* placeholder
+* placeholder
 # Ideation
 # Research
 # Storyboard (x1)
@@ -24,9 +28,21 @@
 * Other tasks outside of UX class, other classes and family stuff
 ## Michael Chua
 ### What I've done since the last time we met.
+* placeholder
+* placeholder
 ### What I'm going to do before we meet again
+* placeholder
+* placeholder
 ### What I'm having problems with
+* placeholder
+* placeholder
 ## Inigo Rosada
 ### What I've done since the last time we met.
+* placeholder
+* placeholder
 ### What I'm going to do before we meet again
+* placeholder
+* placeholder
 ### What I'm having problems with
+* placeholder
+* placeholder
