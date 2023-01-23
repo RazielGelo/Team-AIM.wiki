@@ -7,7 +7,7 @@
 ## Michael Chua
 * StoryBoard
 * Persona (x1)
-# Journey Map (x1)
+* Journey Map (x1)
 ## Inigo Rosada
 * placeholder
 * placeholder
